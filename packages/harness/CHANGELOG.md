@@ -1,5 +1,11 @@
 # @ai-sdk/harness
 
+## 2.0.13
+
+### Patch Changes
+
+- 41acb58: feat(harness): consistently use `harnessMetadata: HarnessV2Metadata` in spec instead of inaccurate `providerMetadata`
+
 ## 2.0.12
 
 ### Patch Changes

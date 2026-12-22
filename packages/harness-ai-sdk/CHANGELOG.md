@@ -1,5 +1,16 @@
 # @ai-sdk/harness-ai-sdk
 
+## 1.0.13
+
+### Patch Changes
+
+- 41acb58: chore(harness-ai-sdk): properly process `harnessMetadata`
+- Updated dependencies [05831f1]
+- Updated dependencies [41acb58]
+  - @ai-sdk/mcp@2.0.122
+  - @ai-sdk/harness@2.0.13
+  - @ai-sdk/tool-bash@2.0.18
+
 ## 1.0.12
 
 ### Patch Changes

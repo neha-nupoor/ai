@@ -1,5 +1,12 @@
 # @ai-sdk/openai
 
+## 4.0.144
+
+### Patch Changes
+
+- 8a979ba: fix(openai): preserve Code Interpreter calls and outputs in follow-up Responses requests when `store` is false
+- 8e8f022: Forward `keywords` and `prompt` to supported OpenAI realtime transcription models instead of dropping them and emitting unsupported option warnings.
+
 ## 4.0.143
 
 ### Patch Changes

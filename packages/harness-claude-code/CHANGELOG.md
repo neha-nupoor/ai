@@ -1,5 +1,18 @@
 # @ai-sdk/harness-claude-code
 
+## 2.0.13
+
+### Patch Changes
+
+- a98b71e: feat(harness-claude-code): support fallback model via `createClaudeCode({ fallbackModel })`
+- d052a47: fix(harness-claude-code): disable builtin `PowerShell` tool because it cannot safely be governed given POSIX differences
+- aceff90: feat(harness-claude-code): support custom agent definitions via `createClaudeCode({ agents })`
+- 41acb58: feat(harness-claude-code): expose subagent tool call parent IDs on `harnessMetadata` (`providerMetadata` in consumer layer)
+- Updated dependencies [05831f1]
+- Updated dependencies [41acb58]
+  - @ai-sdk/mcp@2.0.122
+  - @ai-sdk/harness@2.0.13
+
 ## 2.0.12
 
 ### Patch Changes

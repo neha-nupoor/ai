@@ -1,5 +1,12 @@
 # @ai-sdk/harness-deepagents
 
+## 1.0.225
+
+### Patch Changes
+
+- Updated dependencies [41acb58]
+  - @ai-sdk/harness@2.0.13
+
 ## 1.0.224
 
 ### Patch Changes

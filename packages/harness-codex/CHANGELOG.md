@@ -1,5 +1,15 @@
 # @ai-sdk/harness-codex
 
+## 2.0.13
+
+### Patch Changes
+
+- c92af62: fix(harness-codex): require `item/tool/call` to match the started `dynamicToolCall` item
+- Updated dependencies [05831f1]
+- Updated dependencies [41acb58]
+  - @ai-sdk/mcp@2.0.122
+  - @ai-sdk/harness@2.0.13
+
 ## 2.0.12
 
 ### Patch Changes

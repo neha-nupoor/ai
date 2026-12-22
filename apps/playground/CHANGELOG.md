@@ -1,5 +1,11 @@
 # ai-sdk-playground
 
+## 0.0.15
+
+### Patch Changes
+
+- @ai-sdk/react@4.0.215
+
 ## 0.0.14
 
 ### Patch Changes
